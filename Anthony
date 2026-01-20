@@ -1,0 +1,22 @@
+# -----------------------------------------
+# Name: Anthony Collins
+# Course: COMS-170
+# Program: 1
+# Description: This program stores personal
+# information in variables and displays
+# them to the screen.
+# -----------------------------------------
+
+# Declare and initialize variables
+strName = "Anthony Collins"
+strProgram = "Electrical Technology"
+strCareer = "Electrician"
+strGradDate = "May 2027"
+strFavoriteCharacter = "Goku"
+
+# Display output to the screen
+print("My name is", strName)
+print("My degree program is", strProgram)
+print("My career goal is", strCareer)
+print("My anticipated graduation date is", strGradDate)
+print("My favorite cartoon/animated character is", strFavoriteCharacter)
